@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #FF6B6B;
+  --color-secondary: #4ECDC4;
+  --color-accent: #FFE66D;
+  --color-dark: #292F36;
+  --color-light: #F7FFF7;
+  
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Outfit', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-light text-dark font-sans overflow-x-hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.game-container {
+  @apply relative w-full max-w-md mx-auto h-[100dvh] bg-white shadow-2xl flex flex-col overflow-hidden;
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-lg;
+}
+
+.tab-bar {
+  @apply flex justify-between items-center px-6 py-4 bg-white border-t border-gray-100;
+}
+
+.btn-primary {
+  @apply bg-primary text-white font-bold py-3 px-6 rounded-2xl shadow-lg hover:brightness-110 active:scale-95 transition-all;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-white font-bold py-3 px-6 rounded-2xl shadow-lg hover:brightness-110 active:scale-95 transition-all;
+}
+
+.coin-badge {
+  @apply flex items-center gap-1.5 bg-accent/20 text-yellow-700 font-bold px-3 py-1.5 rounded-full border border-accent/30;
+}
+
